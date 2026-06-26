@@ -37,6 +37,10 @@
   color: white;
   left: 0.8rem;
   top: 0.4rem;
+
+  &:hover {
+    scale: 110%;
+  }
 }
 
 .window_strich {
@@ -52,6 +56,10 @@
   position: absolute;
   bottom: 1rem;
   right: 1rem;
+
+  &:hover {
+    scale: 110%;
+  }
 }
 
 .window__button__text {
@@ -70,6 +78,10 @@
   scale: 280%;
   border-radius: 50%;
   box-shadow: 0.1rem 0.1rem 1px rgba(0, 0, 0, 0.4);
+
+  &:hover {
+    scale: 410%;
+  }
 }
 
 .window__p {
@@ -79,6 +91,10 @@
   top: 4rem;
   left: 6rem;
   font-family: "Segoe UI", Tahoma, sans-serif;
+
+  &:hover {
+    scale: 110%;
+  }
 }
 
 .window__p {
