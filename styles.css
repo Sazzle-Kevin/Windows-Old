@@ -1,0 +1,85 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.window {
+  display: flex;
+  position: relative;
+  height: 13rem;
+  width: 36rem;
+  background: linear-gradient(0.25turn, #a1a1a1, #b3b3b3);
+  border-radius: 6px;
+}
+
+.window__border {
+  border-width: 3px;
+  border-style: solid;
+  border-top-color: white;
+  border-right-color: black;
+  border-bottom-color: black;
+  border-left-color: white;
+}
+
+.window__header {
+  display: flex;
+  position: relative;
+  height: 2rem;
+  width: 36rem;
+  background: linear-gradient(0.25turn, #0c127e, #7c96ff);
+}
+
+.window__header__h1 {
+  position: absolute;
+  font-size: 120%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  left: 0.8rem;
+  top: 0.4rem;
+}
+
+.window_strich {
+  display: flex;
+  position: absolute;
+  top: 2rem;
+  height: 0.1rem;
+  width: 35.62rem;
+  background: linear-gradient(0.25turn, #0d0560, #7380d4);
+}
+
+.window__button {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+}
+
+.window__button__text {
+  padding: 0.5rem 0.75rem;
+  width: 6rem;
+  scale: 140%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  border: none;
+  background-color: transparent;
+}
+
+.window__img {
+  position: absolute;
+  top: 4rem;
+  left: 3rem;
+  scale: 280%;
+  border-radius: 50%;
+  box-shadow: 0.1rem 0.1rem 1px rgba(0, 0, 0, 0.4);
+}
+
+.window__p {
+  position: absolute;
+  font-size: 120%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  top: 4rem;
+  left: 6rem;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.window__p {
+}
